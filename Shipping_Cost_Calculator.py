@@ -12,7 +12,4 @@ print(f"Shipping Cost: {shipping_cost} USD")
 
  # Here is a new update by <nicolerossi5>
 
- # Here is another update by nicolerrosi5
-
-
 
