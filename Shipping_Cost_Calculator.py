@@ -13,7 +13,3 @@ print(f"Shipping Cost: {shipping_cost} USD")
 #Here is a new update by FelipeC0000
 git config --global user.email "fscologna@yahoo.com.br"
 git config --global user.name "FelipeC0000"
-
-#Here is a new update by FelipeC0000
-git add .
-git commit -m "added additional line to Shipping_Cost_Calculator.py"
