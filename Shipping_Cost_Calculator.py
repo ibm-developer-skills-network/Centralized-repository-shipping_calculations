@@ -10,6 +10,4 @@ shipping_cost = weight * rate
 ## Display the result
 print(f"Shipping Cost: {shipping_cost} USD")
 
- # Here is a new update by aklil5
-
-# Here is another update by aklil5
+ # Here is a new update by <your GitHub username>
