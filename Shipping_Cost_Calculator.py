@@ -1,5 +1,4 @@
-# Here is a new update by <Yahya-Elkhateeb>
-# Here is another update by <Yahya-Elkhateeb>
+ # Here is a new update by <Yahya-Elkhateeb>
 
 
 # Shipping Cost Calculator
