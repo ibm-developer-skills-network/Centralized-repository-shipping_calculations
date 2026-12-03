@@ -1,5 +1,4 @@
 # Here is a new update by <iotak0>
-# Here is another update by <iotak0>
 # Shipping Cost Calculator
 
 ## Input package weight and shipping rate
