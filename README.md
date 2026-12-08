@@ -1,4 +1,4 @@
-# LogisticsShippingRates
+This repository demonstrates my practical learning of Git and GitHub branching and collaboration.# LogisticsShippingRates
 Please consider the below factors while contributing
 
 Code Style:
