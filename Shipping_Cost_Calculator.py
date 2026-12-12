@@ -1,5 +1,3 @@
-# Here is another update by gmboee
-
 # Here is a new update by gmboee
 
 # Shipping Cost Calculator
