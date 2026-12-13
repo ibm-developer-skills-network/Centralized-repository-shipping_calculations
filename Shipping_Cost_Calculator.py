@@ -9,4 +9,4 @@ shipping_cost = weight * rate
 
 ## Display the result
 print(f"Shipping Cost: {shipping_cost} USD")
-
+# Updated shipping calculator for Task 3
