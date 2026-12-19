@@ -1,5 +1,4 @@
 # Here is a new update by <flv365>
-# Here is another update by <flv365>
 # Shipping Cost Calculator
 
 ## Input package weight and shipping rate
