@@ -1,5 +1,7 @@
 # Shipping Cost Calculator
- # Here is a new update by preethi-baligar
+ # Here is a new update 1 by preethi-baligar
+# Here is another update 2 by preethi-baligar
+
 
 
 ## Input package weight and shipping rate
