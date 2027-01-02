@@ -11,3 +11,4 @@ shipping_cost = weight * rate
 print(f"Shipping Cost: {shipping_cost} USD")
 
 # Here is a new update by 1175108658-ctrl
+# Here is another update by 1175108658-ctrl
